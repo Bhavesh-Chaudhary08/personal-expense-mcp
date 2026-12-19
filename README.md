@@ -244,3 +244,18 @@ Contributions, suggestions, and bug reports are welcome.
 ## License
 
 No license has been specified yet. All rights reserved unless a license is added to this repository.
+
+## Screenshots
+
+### Expense and Income Management
+
+View recorded expenses, income entries, and net balance through the AI assistant.
+
+![Expense and Income Management](screenshots/expense-management.webp)
+
+### Financial Analytics
+
+View current balance, monthly financial summaries, savings, and category-wise spending insights.
+
+![Financial Analytics](screenshots/financial-analytics.webp)
+
